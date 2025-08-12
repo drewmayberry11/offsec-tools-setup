@@ -36,7 +36,7 @@ The script installs these minimal prerequisites automatically when needed:
 
 ```bash
 # 1) Clone
-git clone https://github.com/<your-user>/<your-repo>.git
+git clone https://github.com/drewmayberry11/offsec-tools-setup.git
 cd <your-repo>
 
 # 2) Make executable
